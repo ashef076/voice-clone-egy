@@ -1,0 +1,7 @@
+coqui-tts>=0.26,<0.28
+transformers>=4.43,<4.50
+numpy<2
+sounddevice
+soundfile
+huggingface_hub
+click
